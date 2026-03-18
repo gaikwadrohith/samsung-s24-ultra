@@ -1,0 +1,7 @@
+const nextConfig = {
+  images: {
+    formats: ['image/webp', 'image/avif'],
+  },
+}
+
+export default nextConfig
